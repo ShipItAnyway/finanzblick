@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "description": "Standard-Kategorisierungsregeln für FinanzBlick. Die Muster sind reguläre Ausdrücke (case-insensitive) und werden auf 'Auftraggeber + Verwendungszweck' angewendet. Die erste passende Regel gewinnt – spezifischere Regeln daher weiter oben platzieren.",
+  "rules": [
+    {
+      "category": "Einnahmen",
+      "patterns": [
+        "gehalt",
+        "gehaltsabrechnung",
+        "lohn(?!kosten)",
+        "bonus",
+        "erstattung",
+        "steuererstattung",
+        "zinsen"
+      ]
+    },
+    {
+      "category": "Miete",
+      "patterns": [
+        "miete",
+        "hausverwaltung",
+        "nebenkosten",
+        "wohnungsgenossenschaft"
+      ]
+    },
+    {
+      "category": "Energie & Nebenkosten",
+      "patterns": [
+        "e\\.?on",
+        "strom",
+        "energie",
+        "stadtwerke",
+        "gasag",
+        "wasserwerk",
+        "abschlag"
+      ]
+    },
+    {
+      "category": "Lebensmittel",
+      "patterns": [
+        "rewe",
+        "edeka",
+        "aldi",
+        "lidl",
+        "penny",
+        "netto marken",
+        "kaufland",
+        "dm-drogerie",
+        "rossmann",
+        "bioladen",
+        "supermarkt"
+      ]
+    },
+    {
+      "category": "Restaurants & Cafés",
+      "patterns": [
+        "restaurant",
+        "cafe|café",
+        "pizzeria",
+        "lieferando",
+        "vapiano",
+        "subway",
+        "mcdonald",
+        "burger king",
+        "bäckerei|baeckerei"
+      ]
+    },
+    {
+      "category": "Mobilität",
+      "patterns": [
+        "bvg",
+        "deutsche bahn|db regio|bahn",
+        "tankstelle|aral|shell|esso",
+        "parkhaus|parken",
+        "monatskarte",
+        "ticket",
+        "uber|taxi"
+      ]
+    },
+    {
+      "category": "Abos & Digital",
+      "patterns": [
+        "netflix",
+        "spotify",
+        "disney\\+?",
+        "amazon prime",
+        "vodafone",
+        "telekom",
+        "mobilfunk",
+        "internet",
+        "\\babo\\b",
+        "apple\\.com",
+        "google one",
+        "youtube premium"
+      ]
+    },
+    {
+      "category": "Shopping",
+      "patterns": [
+        "amazon",
+        "zalando",
+        "mediamarkt|media markt",
+        "saturn",
+        "ikea",
+        "ebay",
+        "kleinanzeigen",
+        "about you",
+        "otto"
+      ]
+    },
+    {
+      "category": "Gesundheit",
+      "patterns": [
+        "apotheke",
+        "arzt|aerztin|ärztin",
+        "zahnarzt",
+        "praxis",
+        "krankenhaus",
+        "physiotherapie"
+      ]
+    },
+    {
+      "category": "Freizeit",
+      "patterns": [
+        "kino",
+        "fitnessstudio|fitness",
+        "konzert",
+        "theater",
+        "museum",
+        "schwimmbad",
+        "urlaub|booking\\.com|airbnb",
+        "steam",
+        "playstation"
+      ]
+    },
+    {
+      "category": "Versicherungen",
+      "patterns": [
+        "versicherung",
+        "allianz",
+        "huk",
+        "aok|barmer|techniker krankenkasse",
+        "haftpflicht",
+        "hausrat"
+      ]
+    },
+    {
+      "category": "Sparen & Transfer",
+      "patterns": [
+        "sparplan",
+        "etf",
+        "ing-diba|ing diba",
+        "depot",
+        "tagesgeld",
+        "sparkonto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "currency": "EUR",
+  "description": "Monatliche Budgetgrenzen in Euro. Passe die Werte an deine persönliche Situation an oder gib mit --budget eine eigene Datei an.",
+  "limits": {
+    "Lebensmittel": 350,
+    "Restaurants & Cafés": 120,
+    "Mobilität": 150,
+    "Abos & Digital": 60,
+    "Shopping": 200,
+    "Freizeit": 150,
+    "Gesundheit": 80
+  }
+}
