@@ -1,0 +1,121 @@
+Umsatzanzeige
+Konto;DE12 3456 7890 1234 5678 90
+Zeitraum;01.01.2025 - 30.06.2025
+
+Buchungstag;Wertstellung;Auftraggeber/Empfänger;Verwendungszweck;Betrag;Währung
+01.01.2025;01.01.2025;Acme Tech GmbH;Gehalt Januar 2025;3200,00;EUR
+01.01.2025;01.01.2025;BVG;Monatskarte Umweltkarte;-49,00;EUR
+02.01.2025;02.01.2025;Fitnessstudio;Mitgliedsbeitrag Fitnessstudio;-29,90;EUR
+02.01.2025;02.01.2025;Vapiano;Kartenzahlung;-27,62;EUR
+03.01.2025;03.01.2025;Hausverwaltung Sonnenschein GmbH;Miete Wohnung;-950,00;EUR
+03.01.2025;03.01.2025;REWE;Kartenzahlung;-49,07;EUR
+05.01.2025;05.01.2025;Vodafone;Mobilfunkvertrag;-39,99;EUR
+06.01.2025;06.01.2025;E.ON;Abschlag Strom;-85,00;EUR
+08.01.2025;08.01.2025;Netflix;Abo Netflix Standard;-15,99;EUR
+09.01.2025;09.01.2025;REWE;Kartenzahlung;-21,25;EUR
+10.01.2025;10.01.2025;ING-DiBa;Sparplan ETF;-400,00;EUR
+10.01.2025;10.01.2025;REWE;Kartenzahlung;-17,40;EUR
+12.01.2025;12.01.2025;Spotify;Spotify Family;-10,99;EUR
+12.01.2025;12.01.2025;Café Milano;Kartenzahlung;-25,06;EUR
+14.01.2025;14.01.2025;Zalando;Online-Einkauf;-27,91;EUR
+20.01.2025;20.01.2025;Subway;Kartenzahlung;-14,07;EUR
+24.01.2025;24.01.2025;REWE;Kartenzahlung;-47,43;EUR
+25.01.2025;25.01.2025;EDEKA;Kartenzahlung;-28,50;EUR
+26.01.2025;26.01.2025;Amazon;Online-Einkauf;-38,89;EUR
+30.01.2025;30.01.2025;REWE;Kartenzahlung;-53,90;EUR
+01.02.2025;01.02.2025;Acme Tech GmbH;Gehalt Februar 2025;3200,00;EUR
+01.02.2025;01.02.2025;BVG;Monatskarte Umweltkarte;-49,00;EUR
+02.02.2025;02.02.2025;Fitnessstudio;Mitgliedsbeitrag Fitnessstudio;-29,90;EUR
+03.02.2025;03.02.2025;Hausverwaltung Sonnenschein GmbH;Miete Wohnung;-950,00;EUR
+05.02.2025;05.02.2025;Vodafone;Mobilfunkvertrag;-39,99;EUR
+06.02.2025;06.02.2025;E.ON;Abschlag Strom;-85,00;EUR
+08.02.2025;08.02.2025;Netflix;Abo Netflix Standard;-15,99;EUR
+09.02.2025;09.02.2025;Lieferando;Kartenzahlung;-10,05;EUR
+09.02.2025;09.02.2025;Vapiano;Kartenzahlung;-31,66;EUR
+10.02.2025;10.02.2025;ING-DiBa;Sparplan ETF;-400,00;EUR
+12.02.2025;12.02.2025;Spotify;Spotify Family;-10,99;EUR
+14.02.2025;14.02.2025;LIDL;Kartenzahlung;-46,03;EUR
+16.02.2025;16.02.2025;Apotheke;Kartenzahlung;-9,35;EUR
+21.02.2025;21.02.2025;ALDI SÜD;Kartenzahlung;-63,46;EUR
+22.02.2025;22.02.2025;Zalando;Online-Einkauf;-44,96;EUR
+22.02.2025;22.02.2025;Kino;Kinoticket;-24,00;EUR
+24.02.2025;24.02.2025;Vapiano;Kartenzahlung;-22,28;EUR
+25.02.2025;25.02.2025;ALDI SÜD;Kartenzahlung;-61,20;EUR
+28.02.2025;28.02.2025;REWE;Kartenzahlung;-46,91;EUR
+01.03.2025;01.03.2025;Acme Tech GmbH;Gehalt März 2025;3200,00;EUR
+01.03.2025;01.03.2025;BVG;Monatskarte Umweltkarte;-49,00;EUR
+02.03.2025;02.03.2025;Fitnessstudio;Mitgliedsbeitrag Fitnessstudio;-29,90;EUR
+03.03.2025;03.03.2025;Hausverwaltung Sonnenschein GmbH;Miete Wohnung;-950,00;EUR
+05.03.2025;05.03.2025;Vodafone;Mobilfunkvertrag;-39,99;EUR
+06.03.2025;06.03.2025;E.ON;Abschlag Strom;-85,00;EUR
+07.03.2025;07.03.2025;REWE;Kartenzahlung;-50,11;EUR
+08.03.2025;08.03.2025;Netflix;Abo Netflix Standard;-15,99;EUR
+08.03.2025;08.03.2025;Zalando;Online-Einkauf;-43,97;EUR
+10.03.2025;10.03.2025;ING-DiBa;Sparplan ETF;-400,00;EUR
+12.03.2025;12.03.2025;Spotify;Spotify Family;-10,99;EUR
+12.03.2025;12.03.2025;MediaMarkt;Online-Einkauf;-103,01;EUR
+14.03.2025;14.03.2025;EDEKA;Kartenzahlung;-25,15;EUR
+15.03.2025;15.03.2025;Acme Tech GmbH;Bonuszahlung 2025;500,00;EUR
+22.03.2025;22.03.2025;ALDI SÜD;Kartenzahlung;-71,41;EUR
+24.03.2025;24.03.2025;EDEKA;Kartenzahlung;-53,53;EUR
+27.03.2025;27.03.2025;Café Milano;Kartenzahlung;-27,90;EUR
+28.03.2025;28.03.2025;EDEKA;Kartenzahlung;-54,34;EUR
+01.04.2025;01.04.2025;Acme Tech GmbH;Gehalt April 2025;3200,00;EUR
+01.04.2025;01.04.2025;BVG;Monatskarte Umweltkarte;-49,00;EUR
+02.04.2025;02.04.2025;Fitnessstudio;Mitgliedsbeitrag Fitnessstudio;-29,90;EUR
+03.04.2025;03.04.2025;Hausverwaltung Sonnenschein GmbH;Miete Wohnung;-950,00;EUR
+03.04.2025;03.04.2025;Subway;Kartenzahlung;-11,09;EUR
+05.04.2025;05.04.2025;Vodafone;Mobilfunkvertrag;-39,99;EUR
+06.04.2025;06.04.2025;E.ON;Abschlag Strom;-85,00;EUR
+06.04.2025;06.04.2025;LIDL;Kartenzahlung;-24,00;EUR
+06.04.2025;06.04.2025;Subway;Kartenzahlung;-17,33;EUR
+07.04.2025;07.04.2025;Lieferando;Kartenzahlung;-12,52;EUR
+08.04.2025;08.04.2025;Netflix;Abo Netflix Standard;-15,99;EUR
+10.04.2025;10.04.2025;ING-DiBa;Sparplan ETF;-400,00;EUR
+12.04.2025;12.04.2025;Spotify;Spotify Family;-10,99;EUR
+13.04.2025;13.04.2025;Apotheke;Kartenzahlung;-23,49;EUR
+14.04.2025;14.04.2025;MediaMarkt;Online-Einkauf;-24,16;EUR
+15.04.2025;15.04.2025;ALDI SÜD;Kartenzahlung;-57,83;EUR
+18.04.2025;18.04.2025;MediaMarkt;Online-Einkauf;-114,62;EUR
+19.04.2025;19.04.2025;EDEKA;Kartenzahlung;-57,72;EUR
+22.04.2025;22.04.2025;LIDL;Kartenzahlung;-38,16;EUR
+01.05.2025;01.05.2025;Acme Tech GmbH;Gehalt Mai 2025;3200,00;EUR
+01.05.2025;01.05.2025;BVG;Monatskarte Umweltkarte;-49,00;EUR
+02.05.2025;02.05.2025;Fitnessstudio;Mitgliedsbeitrag Fitnessstudio;-29,90;EUR
+03.05.2025;03.05.2025;Hausverwaltung Sonnenschein GmbH;Miete Wohnung;-950,00;EUR
+05.05.2025;05.05.2025;Vodafone;Mobilfunkvertrag;-39,99;EUR
+05.05.2025;05.05.2025;Café Milano;Kartenzahlung;-20,68;EUR
+06.05.2025;06.05.2025;E.ON;Abschlag Strom;-85,00;EUR
+07.05.2025;07.05.2025;REWE;Kartenzahlung;-32,44;EUR
+07.05.2025;07.05.2025;Amazon;Online-Einkauf;-54,27;EUR
+08.05.2025;08.05.2025;Netflix;Abo Netflix Standard;-15,99;EUR
+10.05.2025;10.05.2025;ING-DiBa;Sparplan ETF;-400,00;EUR
+12.05.2025;12.05.2025;Spotify;Spotify Family;-10,99;EUR
+12.05.2025;12.05.2025;ALDI SÜD;Kartenzahlung;-59,04;EUR
+17.05.2025;17.05.2025;Konzertkasse;Konzertkarte;-45,00;EUR
+18.05.2025;18.05.2025;Vapiano;Kartenzahlung;-28,36;EUR
+19.05.2025;19.05.2025;REWE;Kartenzahlung;-54,18;EUR
+20.05.2025;20.05.2025;Finanzamt;Steuererstattung 2024;210,00;EUR
+25.05.2025;25.05.2025;LIDL;Kartenzahlung;-16,18;EUR
+26.05.2025;26.05.2025;Vapiano;Kartenzahlung;-31,35;EUR
+01.06.2025;01.06.2025;Acme Tech GmbH;Gehalt Juni 2025;3200,00;EUR
+01.06.2025;01.06.2025;BVG;Monatskarte Umweltkarte;-49,00;EUR
+02.06.2025;02.06.2025;Fitnessstudio;Mitgliedsbeitrag Fitnessstudio;-29,90;EUR
+03.06.2025;03.06.2025;Hausverwaltung Sonnenschein GmbH;Miete Wohnung;-950,00;EUR
+04.06.2025;04.06.2025;Amazon;Online-Einkauf;-42,05;EUR
+05.06.2025;05.06.2025;Vodafone;Mobilfunkvertrag;-39,99;EUR
+06.06.2025;06.06.2025;E.ON;Abschlag Strom;-85,00;EUR
+08.06.2025;08.06.2025;Netflix;Abo Netflix Standard;-15,99;EUR
+09.06.2025;09.06.2025;ALDI SÜD;Kartenzahlung;-29,41;EUR
+10.06.2025;10.06.2025;ING-DiBa;Sparplan ETF;-400,00;EUR
+12.06.2025;12.06.2025;Spotify;Spotify Family;-10,99;EUR
+13.06.2025;13.06.2025;REWE;Kartenzahlung;-22,26;EUR
+14.06.2025;14.06.2025;Café Milano;Kartenzahlung;-25,40;EUR
+15.06.2025;15.06.2025;Apotheke;Kartenzahlung;-6,87;EUR
+16.06.2025;16.06.2025;Zalando;Online-Einkauf;-105,26;EUR
+17.06.2025;17.06.2025;REWE;Kartenzahlung;-49,54;EUR
+17.06.2025;17.06.2025;REWE;Kartenzahlung;-20,80;EUR
+17.06.2025;17.06.2025;EDEKA;Kartenzahlung;-23,19;EUR
+19.06.2025;19.06.2025;REWE;Kartenzahlung;-70,77;EUR
+19.06.2025;19.06.2025;Subway;Kartenzahlung;-31,18;EUR
+29.06.2025;29.06.2025;Café Milano;Kartenzahlung;-15,10;EUR
